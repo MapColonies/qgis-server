@@ -4,3 +4,7 @@ description: Helm chart for QGIS Server
 type: application
 version: 4.0.2
 appVersion: 4.0.2
+dependencies:
+  - name: mclabels
+    version: 1.0.1
+    repository: oci://acrarolibotnonprod.azurecr.io/helm/infra
