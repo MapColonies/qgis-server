@@ -15,6 +15,14 @@ nodePort: 30030 #for minikube deployment only
 resetOnConfigChange: true
 annotations: {}
 
+mclabels:
+  component: backend
+  partOf: serving
+  criticality: customer
+  owner: dem
+  gisDomain: dem
+  logScraping: false
+
 cloudProvider:
   dockerRegistryUrl: acrarolibotnonprod.azurecr.io
   imagePullSecretName: acr-registry
