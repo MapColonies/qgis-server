@@ -16,7 +16,6 @@ resetOnConfigChange: true
 annotations: {}
 
 mclabels:
-  # environment comes from global.mclabels.environment unless set here
   component: backend
   partOf: serving
   criticality: customer
