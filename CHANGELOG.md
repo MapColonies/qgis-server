@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.0.3](https://github.com/MapColonies/qgis-server/compare/v4.0.2...v4.0.3) (2026-12-17)
+
+
+### Bug Fixes
+
+* add mclabels to the pod template (MAPCO-13153) ([#12](https://github.com/MapColonies/qgis-server/issues/12)) ([5ea4b17](https://github.com/MapColonies/qgis-server/commit/5ea4b170ed4039798f8723bc004bea1c78ea53a5))
+
 ## [4.0.2](https://github.com/MapColonies/qgis-server/compare/v4.0.1...v4.0.2) (2026-11-24)
 
 
